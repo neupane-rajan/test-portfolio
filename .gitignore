@@ -1,5 +1,5 @@
 node_modules
 dist
-pack-lock.json
+package-lock.json
 desgin.md
 info.md
