@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { projects, siteData } from '../data/portfolio';
 import { ArrowLeftIcon, ArrowRightIcon } from '../components/Icons';
 import { ProjectMedia } from '../components/ProjectMedia';
+import { NotFoundPage } from './NotFoundPage';
 
 export function CaseStudyPage() {
   const { slug } = useParams();
@@ -20,20 +21,12 @@ export function CaseStudyPage() {
 
   if (!project) {
     return (
-      <section className="section">
-        <div className="container">
-          <h1 className="section-title">Project not found</h1>
-          <p className="body-text muted-text" style={{ marginTop: '16px' }}>
-            The requested case study does not exist.
-          </p>
-          <p style={{ marginTop: '24px' }}>
-            <Link to="/" className="text-link">
-              <ArrowLeftIcon />
-              Back to portfolio
-            </Link>
-          </p>
-        </div>
-      </section>
+      <NotFoundPage
+        title="Case study not found."
+        description="The project you requested is not in the archive. Browse the selected work section to open an available case study."
+        backTo="/#work"
+        backLabel="Back to selected work"
+      />
     );
   }
 

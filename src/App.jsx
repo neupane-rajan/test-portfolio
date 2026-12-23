@@ -5,6 +5,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
 import { CaseStudyPage } from './pages/CaseStudyPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 
 function ScrollToHash() {
   const { hash, pathname } = useLocation();
@@ -15,7 +16,7 @@ function ScrollToHash() {
       if (target) {
         target.scrollIntoView();
       }
-    } else if (pathname === '/') {
+    } else {
       window.scrollTo(0, 0);
     }
   }, [hash, pathname]);
@@ -37,7 +38,7 @@ export function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/work/:slug" element={<CaseStudyPage />} />
-          <Route path="*" element={<HomePage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
       <Footer />

@@ -804,6 +804,159 @@ a.project-media:hover {
   color: var(--muted);
 }
 
+/* 404 Not Found — Architectural elevation layout */
+.not-found {
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.not-found__grid {
+  align-items: center;
+}
+
+.not-found__copy {
+  grid-column: 1 / span 5;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.not-found__code {
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.not-found__title {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.not-found__path {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background-color: var(--surface);
+  font-size: var(--text-small);
+}
+
+.not-found__path code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875rem;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.not-found__visual {
+  grid-column: 6 / span 7;
+}
+
+.not-found-plate {
+  margin: 0;
+}
+
+.not-found-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-media);
+}
+
+.not-found-plate__caption {
+  margin-top: var(--space-2);
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+.not-found-directory {
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.not-found-directory__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.not-found-directory__list {
+  border-top: 1px solid var(--line);
+}
+
+.not-found-directory__row {
+  border-bottom: 1px solid var(--line);
+}
+
+.not-found-directory__link {
+  display: grid;
+  grid-template-columns: 56px minmax(160px, 220px) minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  color: var(--text);
+  text-decoration: none;
+  transition: color var(--duration) var(--ease);
+}
+
+.not-found-directory__link:hover {
+  color: var(--accent);
+}
+
+.not-found-directory__index {
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.not-found-directory__label {
+  font-family: var(--font-heading);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.not-found-directory__desc {
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+.not-found-directory__arrow {
+  display: inline-flex;
+  justify-content: flex-end;
+  color: var(--muted);
+  transition: color var(--duration) var(--ease),
+    transform var(--duration) var(--ease);
+}
+
+.not-found-directory__link:hover .not-found-directory__arrow {
+  color: var(--accent);
+  transform: translateX(3px);
+}
+
 /* Tablet breakpoint */
 @media (max-width: 1023px) {
   .hero__headline-col,
@@ -837,6 +990,11 @@ a.project-media:hover {
     grid-column: span 6;
   }
 
+  .not-found__copy,
+  .not-found__visual {
+    grid-column: 1 / -1;
+  }
+
   .skills-icon-row {
     justify-content: flex-start;
     gap: var(--space-5);
@@ -865,7 +1023,9 @@ a.project-media:hover {
   .case-title-col,
   .case-meta-item,
   .case-section-row__heading,
-  .case-section-row__content {
+  .case-section-row__content,
+  .not-found__copy,
+  .not-found__visual {
     grid-column: 1 / -1;
   }
 
@@ -940,6 +1100,18 @@ a.project-media:hover {
   .case-pager__item--next {
     text-align: left;
     margin-left: 0;
+  }
+
+  .not-found {
+    padding-block: var(--space-5) var(--space-6);
+  }
+
+  .not-found-directory__link {
+    grid-template-columns: 40px minmax(0, 1fr) 20px;
+  }
+
+  .not-found-directory__desc {
+    display: none;
   }
 }
 
