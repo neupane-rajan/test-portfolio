@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#14211F" />
+  <text
+    x="50%"
+    y="54%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#F6F8F7"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-weight="700"
+    font-size="28"
+    letter-spacing="-0.03em"
+  >RN</text>
+</svg>

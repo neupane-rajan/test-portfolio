@@ -1,0 +1,86 @@
+/* Color tokens, typography scale, spacing, layout, and radii
+   Source of truth: desgin.md */
+
+:root {
+  color-scheme: light;
+
+  /* Light theme tokens */
+  --bg: #F6F8F7;
+  --surface: #FFFFFF;
+  --text: #14211F;
+  --muted: #4F615D;
+  --line: #D5DEDB;
+  --accent: #1F4FD8;
+  --on-accent: #FFFFFF;
+
+  /* Typography */
+  --font-heading: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+
+  --text-display: clamp(2.85rem, 6.8vw, 5.25rem);
+  --leading-display: 1.02;
+  --tracking-display: -0.03em;
+
+  --text-h2: clamp(2rem, 3.8vw, 2.875rem);
+  --leading-h2: 1.08;
+  --tracking-h2: -0.022em;
+
+  --text-h3: clamp(1.375rem, 1.8vw, 1.625rem);
+  --leading-h3: 1.22;
+  --tracking-h3: -0.015em;
+
+  --text-body: 1.125rem;
+  --leading-body: 1.62;
+
+  --text-small: 0.9375rem;
+  --leading-small: 1.5;
+
+  /* Spacing scale: 4, 8, 16, 24, 40, 64, 96, 128 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 128px;
+
+  /* Layout */
+  --max-width: 1200px;
+  --gutter: 24px;
+  --mobile-pad: 20px;
+
+  /* Radius */
+  --radius-control: 6px;
+  --radius-media: 12px;
+
+  /* Motion (user-initiated only, 150-200ms) */
+  --duration: 160ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #101A19;
+  --surface: #172423;
+  --text: #E8EFED;
+  --muted: #A3B5B1;
+  --line: #2C3D3A;
+  --accent: #8AA9FF;
+  --on-accent: #101A19;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --bg: #101A19;
+    --surface: #172423;
+    --text: #E8EFED;
+    --muted: #A3B5B1;
+    --line: #2C3D3A;
+    --accent: #8AA9FF;
+    --on-accent: #101A19;
+  }
+}
