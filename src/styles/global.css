@@ -18,9 +18,11 @@ body {
   font-size: var(--text-body);
   font-weight: 400;
   line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
   color: var(--text);
   background-color: var(--bg);
-  font-optical-sizing: auto;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -62,7 +64,6 @@ h3 {
   font-family: var(--font-heading);
   font-weight: 700;
   color: var(--text);
-  font-optical-sizing: auto;
   text-wrap: balance;
 }
 
@@ -130,13 +131,13 @@ p {
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
-  padding: 13px 24px;
+  padding: 13px 22px;
   border: 1.5px solid transparent;
   border-radius: var(--radius-control);
   font-family: var(--font-body);
   font-size: var(--text-small);
   font-weight: 600;
-  letter-spacing: 0.005em;
+  letter-spacing: -0.01em;
   line-height: 1;
   text-decoration: none;
   cursor: pointer;
@@ -215,8 +216,9 @@ p {
 .body-text {
   font-size: var(--text-body);
   line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
   color: var(--text);
-  max-width: 64ch;
+  max-width: 62ch;
 }
 
 .muted-text {
@@ -226,6 +228,7 @@ p {
 .small-text {
   font-size: var(--text-small);
   line-height: var(--leading-small);
+  letter-spacing: var(--tracking-small);
 }
 
 /* Header */
@@ -244,9 +247,9 @@ p {
 
 .site-brand {
   font-family: var(--font-heading);
-  font-size: 1.1875rem;
+  font-size: 1.0625rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   color: var(--text);
   text-decoration: none;
   white-space: nowrap;
@@ -271,7 +274,8 @@ p {
 
 .site-nav__link {
   font-size: var(--text-small);
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--text);
   text-decoration: none;
   padding-block: 4px;
@@ -281,6 +285,10 @@ p {
 .site-nav__link:hover,
 .site-nav__link--accent {
   color: var(--accent);
+}
+
+.site-nav__link--accent {
+  font-weight: 600;
 }
 
 .icon-btn {
@@ -330,11 +338,12 @@ p {
 
 .hero__supporting {
   margin-top: var(--space-4);
-  font-size: clamp(1.1875rem, 1.55vw, 1.375rem);
+  font-size: var(--text-lead);
   font-weight: 400;
-  line-height: 1.55;
+  line-height: var(--leading-lead);
+  letter-spacing: var(--tracking-lead);
   color: var(--muted);
-  max-width: 58ch;
+  max-width: 56ch;
 }
 
 .hero__actions {
@@ -401,11 +410,11 @@ p {
 }
 
 .work-row__index {
-  font-size: var(--text-small);
-  font-weight: 600;
+  font-size: 0.84375rem;
+  font-weight: 500;
   color: var(--muted);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.005em;
 }
 
 .work-row__title-link {
@@ -419,8 +428,9 @@ p {
 }
 
 .work-row__summary {
-  font-size: 1.0625rem;
-  line-height: 1.55;
+  font-size: 1rem;
+  line-height: 1.6;
+  letter-spacing: -0.008em;
   color: var(--muted);
 }
 
@@ -542,10 +552,10 @@ a.project-media:hover {
   padding-left: var(--space-3);
   border-left: 2px solid var(--line);
   font-family: var(--font-heading);
-  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  font-size: clamp(1.1875rem, 1.6vw, 1.375rem);
   font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: -0.015em;
+  line-height: 1.35;
+  letter-spacing: -0.025em;
   color: var(--text);
 }
 
@@ -591,9 +601,10 @@ a.project-media:hover {
 .timeline-row__date {
   grid-column: 1 / span 3;
   font-size: var(--text-small);
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: var(--tracking-small);
   color: var(--muted);
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 .timeline-row__body {
@@ -829,9 +840,9 @@ a.project-media:hover {
 }
 
 .not-found__title {
-  font-size: clamp(2.5rem, 5vw, 3.75rem);
-  line-height: 1.04;
-  letter-spacing: -0.03em;
+  font-size: clamp(2.25rem, 4.6vw, 3.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.038em;
 }
 
 .not-found__path {
@@ -934,9 +945,9 @@ a.project-media:hover {
 
 .not-found-directory__label {
   font-family: var(--font-heading);
-  font-size: 1.1875rem;
+  font-size: 1.0625rem;
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.018em;
 }
 
 .not-found-directory__desc {

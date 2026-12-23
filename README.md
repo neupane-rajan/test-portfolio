@@ -19,7 +19,7 @@ npm run preview
 ## Highlights
 
 - **Skills icon section:** Large, borderless, original-color official brand icons (Python, JavaScript, Rust, HTML5, CSS3, Linux, Git, React) bundled locally from `devicon` with no visible text labels and accessible `alt`/`title` attributes.
-- **Refined typography:** `Bricolage Grotesque` (500, 600, 700) and `Source Sans 3` (400, 500, 600) with optical sizing, `text-wrap: balance` on headings, tight editorial tracking, tabular numerals, and balanced reading measure (`64ch`).
+- **Refined typography:** `Manrope` (400, 500, 600, 700, 800) as the primary type system with tuned geometric tracking (`-0.04em` display, `-0.03em` H2, `-0.02em` H3), `text-wrap: balance` on headings, kerning/ligatures, lining tabular numerals, and a balanced `62ch` reading measure.
 - **Relatable visuals:** Editorial daylight workspace photo (`public/images/about-workspace.jpg`) and crisp 16:9 project screenshots (`public/projects/`).
 - **Light & dark themes:** Follows system preference with a persisted header toggle.
 
